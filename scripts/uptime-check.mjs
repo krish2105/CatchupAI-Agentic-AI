@@ -24,6 +24,8 @@ async function check(name, path, test) {
 await check("liveness", "/api/health", async (r) => (r.ok ? null : `status ${r.status}`));
 await check("readiness", "/api/health/ready", async (r) => {
   const body = await r.json().catch(() => ({}));
+  // Logged (not a failure): whether the AI copilot is live, and which build is serving.
+  console.log(`info readiness: ai ${body.checks?.ai ?? "unknown"}, version ${body.version ?? "unknown"}`);
   return r.ok && body.checks?.database === "ok" ? null : `database ${body.checks?.database ?? "unknown"}`;
 });
 await check("landing page", "/", async (r) => (r.ok && r.headers.get("content-security-policy")?.includes("nonce-") ? null : "missing page or CSP"));
