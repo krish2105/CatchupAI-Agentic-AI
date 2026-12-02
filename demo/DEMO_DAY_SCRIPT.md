@@ -37,7 +37,7 @@ About 420 spoken words: speak calmly, and cut the Start my recovery segment to o
 - **Do you have users?** Not yet. The pilot kit is ready, and testing with students is the next step. Don't claim numbers you don't have.
 
 ## Owner steps before Demo Day
-1. Vercel: add `OPENAI_API_KEY` and `OPENAI_MODEL`, then redeploy. Without them the live copilot is off (production reports `ai: not_configured`).
-2. Apply migrations 0022–0026 to production: `npx supabase db push --remote`, then `npx supabase migration list --linked`.
+1. Vercel: add `OPENAI_API_KEY` and `OPENAI_MODEL`, then redeploy. Without them the live copilot is off (production reports `ai: not_configured`). **Still pending (no key yet): until then, use Plan B for the copilot step.**
+2. ~~Apply migrations 0022–0026 to production~~ Done 2 Dec: all 26 migrations are applied (`npx supabase migration list --linked`).
 3. Re-embed existing documents for OpenAI search, first as a dry run, then: `npx tsx scripts/reembed-documents.ts --allow-remote --apply`.
 4. Rehearse the whole script once on the morning of 5 December with the live copilot, then check /status again just before 2:00 PM.
