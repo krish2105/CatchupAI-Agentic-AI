@@ -2,6 +2,7 @@
 
 | File | Use |
 | --- | --- |
+| [DEMO_DAY_SCRIPT.pdf](DEMO_DAY_SCRIPT.pdf) ([source](DEMO_DAY_SCRIPT.md)) | 3-minute live script for the UAE Agentic AI Festival Demo Day (5 Dec 2026), with Plan B, checklist and likely questions |
 | [DEMO_VIDEO_SCRIPT.pdf](DEMO_VIDEO_SCRIPT.pdf) (Word version alongside) | Script for the 3–4 minute demo video |
 | [LIVE_DEMO_SHOT_LIST.md](LIVE_DEMO_SHOT_LIST.md) | Shot list for recording on the live model |
 | [STORYBOARD.md](STORYBOARD.md) | Scene-by-scene storyboard |
